@@ -244,3 +244,14 @@ img,table,pre{max-width:100%}
 .atalhos span{background:#1d4e79;color:#fff;border-radius:16px}
 .atalhos a:nth-child(3) span{background:#047857}
 .atalhos a:nth-child(4) span{background:#374151}
+
+/* Todas paginas app */
+main .container>h1,main h1{font-size:clamp(26px,5vw,38px);color:#16324f}
+.job-list{list-style:none;padding:0;display:grid;gap:14px}
+.job-item{background:#fff;border:1px solid #e5e7eb;padding:20px}
+.filters,.filter-box{background:#fff;border-radius:20px;padding:18px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+input,select,textarea{min-height:52px;border-radius:14px!important}
+.dark .top-actions button{color:#fff!important}
+.dark .main-nav{background:#1f2937}.dark .main-nav a{color:#fff}
+.dark .bottom-nav a{color:#fff}
+.atalhos a span{font-size:26px}
