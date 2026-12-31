@@ -176,3 +176,17 @@ body{background:#f4f2ee}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:1000;padding:16px}
 .modal-box{background:#fff;border-radius:16px;padding:28px;max-width:420px;text-align:center}
 .linkbtn{background:none;border:0;color:#666;margin-top:12px;cursor:pointer;text-decoration:underline}
+
+/* LinkedIn forte */
+body{background:#f4f2ee!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif!important}
+.container{max-width:1128px!important}
+.topbar{background:#fff!important;height:56px;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 2px 4px rgba(0,0,0,.06)!important}
+.brand-left strong{color:#0a66c2!important;font-size:20px}
+h1,h2,h3{color:#191919!important;text-align:left!important}
+.job-card,.card,.checkout,article{background:#fff!important;border:1px solid #e0e0e0!important;border-radius:12px!important;padding:20px!important;margin:12px 0!important;box-shadow:0 1px 3px rgba(0,0,0,.08)!important;text-align:left!important}
+.job-card a{color:#0a66c2!important;font-weight:700}
+.btn,button[type=submit]{background:#0a66c2!important;color:#fff!important;border-radius:24px!important;padding:10px 22px!important;font-weight:700}
+.btn.green{background:#057642!important}
+input,select,textarea{border:1px solid #666!important;border-radius:6px!important;padding:12px!important;background:#fff!important}
+.plan{border:2px solid #e0e0e0!important;border-radius:12px!important;background:#fff!important}
+.plan.active{border-color:#0a66c2!important;background:#e8f3ff!important;box-shadow:0 0 0 2px #0a66c2 inset}
