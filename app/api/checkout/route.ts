@@ -8,6 +8,6 @@ export async function POST(req:Request){
  const headers={"Content-Type":"application/json",access_token:key};
  const cust=await fetch(`${base}/customers`,{method:"POST",headers,body:JSON.stringify({name:body.nome,email:body.email,mobilePhone:String(body.whatsapp||"").replace(/\D/g,"")})}).then(r=>r.json());
  const due=new Date(Date.now()+86400000).toISOString().slice(0,10);
- const pay=await fetch(`${base}/payments`,{method:"POST",headers,body:JSON.stringify({customer:cust.id,billingType:"UNDEFINED",value:plan.preco,dueDate:due,description:`Divulgação Vagas Abertas PB - ${plan.dias} dia(s)`,externalReference:JSON.stringify(body).slice(0,500)})}).then(r=>r.json());
+ const pay=await fetch(`${base}/payments`,{method:"POST",headers,body:JSON.stringify({customer:cust.id,billingType:"UNDEFINED",value:plan.preco,dueDate:due,description:`Divulgação Vagas Abertas PB - ${plan.dias} dia(s)`,externalReference:`vagas-${Date.now()}`})}).then(r=>r.json());
  return NextResponse.json({init_point:pay.invoiceUrl,id:pay.id,error:pay.errors?.[0]?.description});
 }
