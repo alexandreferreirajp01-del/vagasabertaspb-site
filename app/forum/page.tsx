@@ -1,0 +1,1 @@
+export default function Forum(){return <section><h1>Fórum Vagas Abertas PB</h1><p>Espaço da comunidade para postar textos e imagens, tirar dúvidas e compartilhar oportunidades. Em breve com login Google, Microsoft, Facebook e Apple.</p></section>}
