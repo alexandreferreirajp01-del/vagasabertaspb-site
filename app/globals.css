@@ -160,3 +160,19 @@ h2{font-size:clamp(22px,3.5vw,30px)}
 .error{color:#b3261e;text-align:center;font-weight:700}
 img{max-width:100%;height:auto}
 @media(max-width:640px){main .container{border-radius:0;box-shadow:none}.checkout{padding:16px}.job-item{padding:16px}}
+
+/* LinkedIn style */
+body{background:#f4f2ee}
+.topbar{background:#fff;border-bottom:1px solid #e0e0e0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.card,.job-card,.checkout{background:#fff;border:1px solid #e0e0e0;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.btn{background:#0a66c2;border-radius:24px}
+.btn.green{background:#057642}
+.urgencia{background:#fff3cd;border:1px solid #ffe08a;border-radius:10px;padding:12px;text-align:center;margin-bottom:16px}
+.upsell{background:#e8f3ff;border:1px solid #b7d7f7;border-radius:10px;padding:14px;text-align:center;margin:14px 0}
+.upsell button{background:#0a66c2;color:#fff;border:0;border-radius:20px;padding:8px 16px;margin-left:8px;cursor:pointer}
+.plan em{display:block;color:#057642;font-style:normal;font-weight:700;font-size:12px}
+.desconto{color:#057642;text-align:center;font-weight:700}
+.toast{position:fixed;left:16px;bottom:16px;background:#1b1f23;color:#fff;padding:12px 16px;border-radius:10px;z-index:999;max-width:85vw;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:1000;padding:16px}
+.modal-box{background:#fff;border-radius:16px;padding:28px;max-width:420px;text-align:center}
+.linkbtn{background:none;border:0;color:#666;margin-top:12px;cursor:pointer;text-decoration:underline}
