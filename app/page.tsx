@@ -19,13 +19,13 @@ export default function Home() {
         <Link className="hero-search" href="/vagas">🔍&nbsp; Buscar Vagas na PB</Link>
         <Link className="hero-login" href="/anuncie">Parcerias — Anuncie sua vaga</Link>
         <div className="atalhos">
-          <Link href="/vagas"><span>🔍</span>Vagas na PB</Link>
-          <Link href="/blog"><span>◐</span>Dicas</Link>
-          <Link href="/categorias/concursos"><span>📰</span>Notícias</Link>
+          <Link href="/vagas"><span>⌕</span>Vagas na PB</Link>
+          <Link href="/blog"><span>💡</span>Dicas</Link>
+          <Link href="/categorias/concursos"><span>▤</span>Notícias</Link>
           <a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span>👥</span>Grupos</a>
         </div>
       </section>
-      <section className="insta"><div className="hub-ico">📷</div><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>Vagas, dicas e novidades direto no seu feed! 🔥</p><a className="btn white big" href="https://www.instagram.com/vagasabertaspb" target="_blank" rel="noreferrer">📷 Seguir no Instagram</a><p>Junte-se a milhares de seguidores!</p></section>
+      <section className="insta"><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>Vaga nova todo dia, antes de todo mundo. Quem segue, se candidata primeiro! 🔥</p><a className="btn white big" href="https://www.instagram.com/vagasabertaspb" target="_blank" rel="noreferrer">Seguir no Instagram</a><p>Junte-se a milhares de seguidores!</p></section>
       <div className="ad-slot">Espaço reservado para publicidade (Google AdSense)</div>
 
       <h2>Vagas e oportunidades desta semana</h2>
