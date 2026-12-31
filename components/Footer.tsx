@@ -54,6 +54,6 @@ export default function Footer() {
           anunciantes; nunca pague taxa para se candidatar.
         </p>
       </div>
-    <nav className="bottom-nav"><Link href="/"><span>🏠</span>Início</Link><Link href="/vagas"><span>💼</span>Vagas</Link><Link href="/categorias/concursos"><span>📰</span>Notícias</Link><a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span>👥</span>Grupos</a><Link href="/blog"><span>💬</span>Feed</Link></nav></footer>
+    <nav className="bottom-nav"><Link href="/"><span>⌂</span>Início</Link><Link href="/vagas"><span>▣</span>Vagas</Link><Link href="/blog"><span>▤</span>Notícias</Link><a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span>👥</span>Grupos</a><Link href="/blog"><span>◐</span>Dicas</Link></nav></footer>
   );
 }

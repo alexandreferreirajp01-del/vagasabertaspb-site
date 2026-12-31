@@ -12,9 +12,9 @@ export default function Header(){
  return <header className="topbar">
   <div className="container">
    <div className="top-row">
-    <Link href="/" className="brand-left"><img src={FOTO_ALEXANDRE} alt={`Foto de ${SITE.author}`}/><span><strong>{SITE.name}</strong><small>{SITE.slogan}</small></span></Link>
+    <span></span>
     <div className="top-actions">
-     <button aria-label="Tema">🌙</button>
+     <button aria-label="Modo escuro" onClick={()=>document.documentElement.classList.toggle("dark")}>☾</button>
      <button aria-label="Abrir menu" aria-expanded={menu} onClick={()=>{setMenu(!menu);setSearch(false)}}>☰</button>
     </div>
    </div>
