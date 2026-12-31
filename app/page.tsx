@@ -13,29 +13,22 @@ export default function Home() {
     .slice(0, 5);
   return (
     <>
-      <section className="hero">
-        <h1>{SITE.slogan}</h1>
-        <p>
-          A {SITE.name}, de {SITE.author} ({SITE.business}), divulga todos os dias
-          vagas de emprego em João Pessoa e na Paraíba, oportunidades home office
-          para todo o Brasil, concursos públicos e cursos gratuitos — sempre com o
-          prazo de inscrições conferido na fonte oficial e o contato direto da
-          empresa, sem cobrar nada do candidato.
-        </p>
-        <div className="stats">
-          <div className="stat"><strong>{open.length}</strong><span>oportunidades abertas</span></div>
-          <div className="stat"><strong>{JOBS.filter((j) => j.category === "joao-pessoa").length}</strong><span>vagas em João Pessoa</span></div>
-          <div className="stat"><strong>{JOBS.filter((j) => j.remote).length}</strong><span>remotas / online</span></div>
-          <div className="stat"><strong>62 mil+</strong><span>seguidores no Instagram</span></div>
-        </div>
-        <div className="btn-row">
-          <a className="btn green" href={SITE.channelUrl} target="_blank" rel="noreferrer">
-            Receber vagas no canal do WhatsApp
-          </a>
-          <Link className="btn light" href="/anuncie">Anuncie sua vaga</Link>
+      <section className="hero-base44">
+        <h1>Sua próxima oportunidade está aqui</h1>
+        <p>Vagas atualizadas diariamente em João Pessoa, Campina Grande e toda a Paraíba</p>
+        <Link className="hero-search" href="/vagas">🔍&nbsp; Buscar Vagas na PB</Link>
+        <Link className="hero-login" href="/links">Entrar / Cadastrar</Link>
+        <div className="atalhos">
+          <Link href="/vagas"><span>🔍</span>Vagas na PB</Link>
+          <Link href="/blog"><span>💬</span>Feed</Link>
+          <Link href="/categorias/concursos"><span>📰</span>Notícias</Link>
+          <a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span>👥</span>Grupos</a>
         </div>
       </section>
-
+      <section className="hub"><div className="hub-ico">👥</div><h2>Hub de Comunidades</h2><p>Grupos de vagas, negócios e serviços</p><a className="btn green big" href={SITE.channelUrl} target="_blank" rel="noreferrer">👥 Ver Comunidades</a></section>
+      <section className="assistente"><div className="hub-ico">💬</div><h2>Assistente de Vagas</h2><p>Encontre a vaga ideal via WhatsApp</p><a className="btn white big" href="https://wa.me/5583998563368" target="_blank" rel="noreferrer">💬 Falar no WhatsApp</a></section>
+      <section className="insta"><div className="hub-ico">📷</div><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>Vagas, dicas e novidades direto no seu feed! 🔥</p><a className="btn white big" href="https://www.instagram.com/vagasabertaspb" target="_blank" rel="noreferrer">📷 Seguir no Instagram</a><p>Junte-se a milhares de seguidores!</p></section>
+      <section className="curriculos"><h2>📄 Gerador de Currículos</h2><p>Currículo profissional pronto para enviar às empresas.</p><Link className="btn light" href="/anuncie">Pedir meu currículo</Link></section>
       <div className="ad-slot">Espaço reservado para publicidade (Google AdSense)</div>
 
       <h2>Vagas e oportunidades desta semana</h2>
