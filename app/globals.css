@@ -269,3 +269,6 @@ p{text-align:left}
 .cookie-banner{bottom:76px!important;z-index:350}
 .atalhos a{min-height:110px;padding:14px 4px}
 .bottom-nav span{filter:grayscale(1);opacity:.85}
+main{padding-top:0!important;margin-top:0!important}
+.hero-base44{margin-top:0!important}
+.container:has(.hero-base44){padding-top:0}
