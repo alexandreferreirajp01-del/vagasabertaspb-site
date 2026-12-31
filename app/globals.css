@@ -136,3 +136,7 @@ footer .copy { text-align: center; color: var(--muted); font-size: 13px; margin-
  nav.main-nav a{padding:12px 4px;border-top:1px solid var(--border)}
  .search-box a{flex-direction:column;gap:2px}.search-box a span{text-align:left}
 }
+
+/* Correção foto menu */
+.brand-left img{width:44px!important;height:44px!important;min-width:44px;max-width:44px;border-radius:50%!important;object-fit:cover!important;object-position:center top}
+@media(max-width:760px){.brand-left img{width:40px!important;height:40px!important;min-width:40px;max-width:40px}}
