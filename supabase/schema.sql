@@ -7,3 +7,8 @@ create table if not exists mensagens(id uuid primary key default gen_random_uuid
 alter table vagas enable row level security; alter table clientes enable row level security; alter table pedidos enable row level security; alter table programacao enable row level security; alter table mensagens enable row level security;
 create policy "vagas publicas" on vagas for select using(status='publicada');
 insert into storage.buckets(id,name,public) values('artes-vagas','artes-vagas',true) on conflict do nothing;
+
+create table if not exists public.forum_posts(id uuid primary key default gen_random_uuid(),autor text,texto text not null,criado_em timestamptz default now());
+alter table public.forum_posts enable row level security;
+create policy "forum leitura publica" on public.forum_posts for select using(true);
+create policy "forum postar logado" on public.forum_posts for insert to authenticated with check(true);
