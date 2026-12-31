@@ -278,3 +278,8 @@ h1{font-size:32px!important}
 .bottom-nav .ico svg{width:26px;height:26px}
 .bottom-nav a{color:#64748b}
 .bottom-nav a:first-child{color:#111827;font-weight:700}
+.atalhos a{background:#fff;border-radius:24px;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.atalhos span{width:64px;height:64px;border-radius:18px;background:#2f5d8a;color:#fff}
+.atalhos a:first-child span{background:#fff;color:#16324f;border:3px solid #16324f}
+.atalhos a:nth-child(3) span{background:#1f7a4d}
+.atalhos a:nth-child(4) span{background:#4b5563}
