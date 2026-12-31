@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
+import CheckoutForm from "./CheckoutForm";
 
 export const metadata: Metadata = {
   title: "Anuncie sua vaga",
@@ -37,6 +38,7 @@ export default function AnunciePage() {
         profissional, com link clicável direto para o WhatsApp da sua empresa
         receber os currículos.
       </p>
+      <CheckoutForm />
       <div className="btn-row">
         <a
           className="btn green"
