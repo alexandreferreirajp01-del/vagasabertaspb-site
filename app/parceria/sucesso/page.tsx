@@ -1,0 +1,1 @@
+export default function Page(){return <div className="text-page"><h1>Pagamento recebido!</h1><p className="center">Sua vaga entrará na programação nos dias e horário escolhidos, em todas as redes e no site. Qualquer dúvida: WhatsApp (83) 99856-3368.</p></div>}
