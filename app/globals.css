@@ -114,3 +114,25 @@ footer .copy { text-align: center; color: var(--muted); font-size: 13px; margin-
   .brand .site-name { font-size: 27px; }
   .map-box { height: 280px; }
 }
+
+/* Menu fixo no topo */
+.topbar{position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(11,42,91,.10)}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0 2px}
+.brand-left{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);min-width:0}
+.brand-left img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--navy);flex:0 0 auto}
+.brand-left span{display:flex;flex-direction:column;line-height:1.2}
+.brand-left strong{font-size:25px}
+.brand-left small{color:var(--muted);font-size:13px}
+.top-actions{display:flex;gap:8px}
+.top-actions button{width:44px;height:44px;border:1px solid var(--border);background:#fff;border-radius:10px;font-size:22px;cursor:pointer;color:var(--navy)}
+.search-box{display:flex;flex-direction:column;gap:6px;padding:10px 0 14px}
+.search-box input{width:100%;padding:13px 15px;border:2px solid var(--navy);border-radius:10px;font-size:16px}
+.search-box a{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;text-decoration:none;background:#fff}
+.search-box a span{color:var(--muted);font-size:14px;text-align:right}
+@media(max-width:760px){
+ .brand-left img{width:50px;height:50px}.brand-left strong{font-size:20px}.brand-left small{display:none}
+ nav.main-nav{display:none;flex-direction:column;align-items:stretch;gap:0;padding:4px 0 12px}
+ nav.main-nav.open{display:flex}
+ nav.main-nav a{padding:12px 4px;border-top:1px solid var(--border)}
+ .search-box a{flex-direction:column;gap:2px}.search-box a span{text-align:left}
+}
