@@ -2,7 +2,7 @@ import {NextResponse} from "next/server"; import {PLANS} from "@/lib/plans";
 export async function POST(req:Request){
  const body=await req.json(); const plan=PLANS.find(p=>p.dias===Number(body.dias));
  if(!plan) return NextResponse.json({error:"Plano inválido"},{status:400});
- const key=process.env.ASAAS_API_KEY;
+ const key=(process.env.ASAAS_API_KEY||"").trim();
  if(!key) return NextResponse.json({error:"Pagamento Asaas ainda não configurado. Fale no WhatsApp (83) 99856-3368.",plano:plan},{status:503});
  const base=process.env.ASAAS_ENV==="sandbox"?"https://api-sandbox.asaas.com/v3":"https://api.asaas.com/v3";
  const headers={"Content-Type":"application/json",access_token:key};
