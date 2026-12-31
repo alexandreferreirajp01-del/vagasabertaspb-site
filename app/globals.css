@@ -294,3 +294,6 @@ body{font-size:14px}
 
 .bottom-nav a.active{color:#0a66c2!important;font-weight:700}
 .bottom-nav a{color:#64748b}
+.bottom-nav a{text-decoration:none!important}
+.bottom-nav a.active{color:#0a66c2!important}
+.bottom-nav a.active svg{stroke:#0a66c2}
