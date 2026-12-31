@@ -288,3 +288,6 @@ body{font-size:14px}
 .atalhos{gap:10px}
 .atalhos a{min-height:96px;padding:12px 4px;font-size:14px;border-radius:20px}
 .atalhos span{width:52px;height:52px;border-radius:15px;font-size:24px}
+.atalhos a{min-height:82px;padding:10px 2px;font-size:13px}
+.atalhos span{width:44px;height:44px;border-radius:13px;font-size:20px}
+.hero-search,.hero-login{padding:14px;font-size:16px;border-radius:14px}
