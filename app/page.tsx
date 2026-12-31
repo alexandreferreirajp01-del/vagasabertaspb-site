@@ -17,7 +17,7 @@ export default function Home() {
         <h1>Sua próxima oportunidade está aqui</h1>
         <p>Vagas atualizadas diariamente em João Pessoa, Campina Grande e toda a Paraíba</p>
         <Link className="hero-search" href="/vagas">🔍&nbsp; Buscar Vagas na PB</Link>
-        <Link className="hero-login" href="/links">Entrar / Cadastrar</Link>
+        <Link className="hero-login" href="/anuncie">Parcerias — Anuncie sua vaga</Link>
         <div className="atalhos">
           <Link href="/vagas"><span>🔍</span>Vagas na PB</Link>
           <Link href="/blog"><span>💬</span>Feed</Link>
