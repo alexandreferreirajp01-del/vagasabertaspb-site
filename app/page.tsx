@@ -26,9 +26,7 @@ export default function Home() {
         </div>
       </section>
       <section className="hub"><div className="hub-ico">👥</div><h2>Hub de Comunidades</h2><p>Grupos de vagas, negócios e serviços</p><a className="btn green big" href={SITE.channelUrl} target="_blank" rel="noreferrer">👥 Ver Comunidades</a></section>
-      <section className="assistente"><div className="hub-ico">💬</div><h2>Assistente de Vagas</h2><p>Encontre a vaga ideal via WhatsApp</p><a className="btn white big" href="https://wa.me/5583998563368" target="_blank" rel="noreferrer">💬 Falar no WhatsApp</a></section>
       <section className="insta"><div className="hub-ico">📷</div><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>Vagas, dicas e novidades direto no seu feed! 🔥</p><a className="btn white big" href="https://www.instagram.com/vagasabertaspb" target="_blank" rel="noreferrer">📷 Seguir no Instagram</a><p>Junte-se a milhares de seguidores!</p></section>
-      <section className="curriculos"><h2>📄 Gerador de Currículos</h2><p>Currículo profissional pronto para enviar às empresas.</p><Link className="btn light" href="/anuncie">Pedir meu currículo</Link></section>
       <div className="ad-slot">Espaço reservado para publicidade (Google AdSense)</div>
 
       <h2>Vagas e oportunidades desta semana</h2>

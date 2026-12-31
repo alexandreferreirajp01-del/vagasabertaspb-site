@@ -235,3 +235,12 @@ body{padding-bottom:84px!important}
 img,table,pre{max-width:100%}
 .job-item,.job-card,article,.checkout{border-radius:18px!important}
 .btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;border-radius:16px!important}
+
+.dark body,.dark{background:#111827!important;color:#f9fafb}
+.dark .topbar,.dark .bottom-nav,.dark .job-item,.dark .hub{background:#1f2937!important;color:#f9fafb}
+.dark a{color:#93c5fd}
+.bottom-nav span{font-size:24px;line-height:1}
+.atalhos a{border-radius:20px;min-height:124px}
+.atalhos span{background:#1d4e79;color:#fff;border-radius:16px}
+.atalhos a:nth-child(3) span{background:#047857}
+.atalhos a:nth-child(4) span{background:#374151}
