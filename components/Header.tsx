@@ -14,11 +14,10 @@ export default function Header(){
    <div className="top-row">
     <Link href="/" className="brand-left"><img src={FOTO_ALEXANDRE} alt={`Foto de ${SITE.author}`}/><span><strong>{SITE.name}</strong><small>{SITE.slogan}</small></span></Link>
     <div className="top-actions">
-     <button aria-label="Buscar vagas" onClick={()=>{setSearch(!search);setMenu(false)}}>🔍</button>
+     <button aria-label="Tema">🌙</button>
      <button aria-label="Abrir menu" aria-expanded={menu} onClick={()=>{setMenu(!menu);setSearch(false)}}>☰</button>
     </div>
    </div>
-   <p className="date-line">João Pessoa/PB · {today} · {JOBS.length} vagas e oportunidades publicadas</p>
    {search&&<div className="search-box"><input autoFocus value={q} onChange={e=>setQ(e.target.value)} placeholder="Buscar cargo, empresa, cidade ou função..."/>
     {q.trim().length>=2&&(results.length?results.map(j=><Link key={j.slug} href={`/vagas/${j.slug}`} onClick={()=>setSearch(false)}><strong>{j.title}</strong><span>{j.company} · {j.city}/{j.state}</span></Link>):<p>Nenhuma vaga encontrada. Tente outro termo.</p>)}
    </div>}
