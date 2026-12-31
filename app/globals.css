@@ -297,3 +297,5 @@ body{font-size:14px}
 .bottom-nav a{text-decoration:none!important}
 .bottom-nav a.active{color:#0a66c2!important}
 .bottom-nav a.active svg{stroke:#0a66c2}
+
+.bottom-nav a{color:#64748b!important}.bottom-nav a.active{color:#0a66c2!important}.map{max-height:320px;overflow:hidden;border-radius:16px}

@@ -25,13 +25,13 @@ export default function Home() {
           <a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span>👥</span>Grupos</a>
         </div>
       </section>
-      <section className="insta"><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>Vaga nova todo dia, antes de todo mundo. Quem segue, se candidata primeiro! 🔥</p><a className="btn white big" href="https://www.instagram.com/vagasabertaspb" target="_blank" rel="noreferrer">Seguir no Instagram</a><p>Junte-se a milhares de seguidores!</p></section>
+      <MapJobs jobs={open} /><section className="insta"><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>Vaga nova todo dia, antes de todo mundo. Quem segue, se candidata primeiro! 🔥</p><a className="btn white big" href="https://www.instagram.com/vagasabertaspb" target="_blank" rel="noreferrer">Seguir no Instagram</a><p>Junte-se a milhares de seguidores!</p></section>
       <div className="ad-slot">Espaço reservado para publicidade (Google AdSense)</div>
 
       <h2>Vagas e oportunidades desta semana</h2>
       <JobExplorer jobs={JOBS} />
 
-      <MapJobs jobs={open} />
+      
 
       {closing.length > 0 && (
         <section>
