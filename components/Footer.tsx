@@ -1,7 +1,9 @@
+"use client";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 
-export default function Footer() {
+export default function Footer() { const path=usePathname(); const cls=(h:string)=>path===h?"active":"";
   return (
     <footer>
       <div className="container">
@@ -19,13 +21,13 @@ export default function Footer() {
           <div>
             <h3>Oportunidades</h3>
             <ul>
-              <li><Link href="/vagas">Todas as vagas</Link></li>
+              <li><Link className={cls("/vagas")} href="/vagas">Todas as vagas</Link></li>
               <li><Link href="/categorias/joao-pessoa">Vagas em João Pessoa</Link></li>
               <li><Link href="/categorias/home-office">Home office</Link></li>
               <li><Link href="/categorias/concursos">Concursos</Link></li>
               <li><Link href="/categorias/cursos">Cursos gratuitos</Link></li>
               <li><Link href="/categorias/estagio">Estágio</Link></li>
-              <li><Link href="/blog">Dicas de carreira</Link></li>
+              <li><Link className={cls("/blog")} href="/blog">Dicas de carreira</Link></li>
             </ul>
           </div>
           <div>
@@ -54,6 +56,6 @@ export default function Footer() {
           anunciantes; nunca pague taxa para se candidatar.
         </p>
       </div>
-    <nav className="bottom-nav"><Link href="/"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg></span>Início</Link><Link href="/vagas"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M9 7v13M15 7v13"/></svg></span>Vagas</Link><Link href="/blog"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>Notícias</Link><a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M16 5a3 3 0 0 1 0 6M21 20c0-3-2-4-4-5"/></svg></span>Grupos</a><Link href="/blog"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 4 10c-.7.6-1 1-1 2H9c0-1-.3-1.4-1-2a6 6 0 0 1 4-10z"/></svg></span>Dicas</Link></nav></footer>
+    <nav className="bottom-nav"><Link className={cls("/")} href="/"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg></span>Início</Link><Link href="/vagas"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M9 7v13M15 7v13"/></svg></span>Vagas</Link><Link href="/blog"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>Notícias</Link><a href={SITE.channelUrl} target="_blank" rel="noreferrer"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M16 5a3 3 0 0 1 0 6M21 20c0-3-2-4-4-5"/></svg></span>Grupos</a><Link className={cls("/forum")} href="/forum"><span className="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5zM10 21h4M12 3a6 6 0 0 1 4 10c-.7.6-1 1-1 2H9c0-1-.3-1.4-1-2a6 6 0 0 1 4-10z"/></svg></span>Fórum</Link></nav></footer>
   );
 }
