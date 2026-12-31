@@ -2,8 +2,12 @@ import {NextResponse} from "next/server"; import {PLANS} from "@/lib/plans";
 export async function POST(req:Request){
  const body=await req.json(); const plan=PLANS.find(p=>p.dias===Number(body.dias));
  if(!plan) return NextResponse.json({error:"Plano inválido"},{status:400});
- const token=process.env.MERCADOPAGO_ACCESS_TOKEN;
- if(!token) return NextResponse.json({error:"Pagamento ainda não configurado. Fale no WhatsApp (83) 99856-3368.",plano:plan},{status:503});
- const r=await fetch("https://api.mercadopago.com/checkout/preferences",{method:"POST",headers:{Authorization:`Bearer ${token}`,"Content-Type":"application/json"},body:JSON.stringify({items:[{title:`Divulgação Vagas Abertas PB - ${plan.dias} dia(s)`,quantity:1,currency_id:"BRL",unit_price:plan.preco}],payer:{name:body.nome,email:body.email},back_urls:{success:"https://www.vagasabertaspb.com.br/parceria/sucesso",failure:"https://www.vagasabertaspb.com.br/anuncie",pending:"https://www.vagasabertaspb.com.br/parceria/sucesso"},auto_return:"approved",notification_url:"https://www.vagasabertaspb.com.br/api/webhook/mercadopago",metadata:body})});
- const data=await r.json(); return NextResponse.json({init_point:data.init_point,id:data.id});
+ const key=process.env.ASAAS_API_KEY;
+ if(!key) return NextResponse.json({error:"Pagamento Asaas ainda não configurado. Fale no WhatsApp (83) 99856-3368.",plano:plan},{status:503});
+ const base=process.env.ASAAS_ENV==="sandbox"?"https://api-sandbox.asaas.com/v3":"https://api.asaas.com/v3";
+ const headers={"Content-Type":"application/json",access_token:key};
+ const cust=await fetch(`${base}/customers`,{method:"POST",headers,body:JSON.stringify({name:body.nome,email:body.email,mobilePhone:String(body.whatsapp||"").replace(/\D/g,"")})}).then(r=>r.json());
+ const due=new Date(Date.now()+86400000).toISOString().slice(0,10);
+ const pay=await fetch(`${base}/payments`,{method:"POST",headers,body:JSON.stringify({customer:cust.id,billingType:"UNDEFINED",value:plan.preco,dueDate:due,description:`Divulgação Vagas Abertas PB - ${plan.dias} dia(s)`,externalReference:JSON.stringify(body).slice(0,500)})}).then(r=>r.json());
+ return NextResponse.json({init_point:pay.invoiceUrl,id:pay.id,error:pay.errors?.[0]?.description});
 }
