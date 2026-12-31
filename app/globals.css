@@ -283,3 +283,8 @@ h1{font-size:32px!important}
 .atalhos a:first-child span{background:#fff;color:#16324f;border:3px solid #16324f}
 .atalhos a:nth-child(3) span{background:#1f7a4d}
 .atalhos a:nth-child(4) span{background:#4b5563}
+body{font-size:14px}
+.hero-base44 h1{font-size:28px!important}
+.atalhos{gap:10px}
+.atalhos a{min-height:96px;padding:12px 4px;font-size:14px;border-radius:20px}
+.atalhos span{width:52px;height:52px;border-radius:15px;font-size:24px}
