@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const adsense = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+  const adsense = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-8605408842983455";
   return (
     <html lang="pt-BR">
       <body>
