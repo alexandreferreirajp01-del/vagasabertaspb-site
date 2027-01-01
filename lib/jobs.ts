@@ -66,6 +66,22 @@ const REMOTO = { city: "Remoto (Brasil)", state: "BR", lat: -14.235, lng: -51.92
 export const JOBS: Job[] = [
   // ---------- Clientes ativos — João Pessoa/PB ----------
   {
+    slug: "operador-caixa-delivery-arboreo-restaurante",
+    title: "Operador(a) de Caixa/Delivery",
+    company: "Arbóreo Restaurante",
+    ...JP,
+    category: "joao-pessoa",
+    role: "Alimentação",
+    contract: "Turno manhã/tarde",
+    deadline: "2027-01-07",
+    description:
+      "Vaga de Operador(a) de Caixa/Delivery no Arbóreo Restaurante, no Jardim Oceania, em João Pessoa/PB, para turno manhã/tarde. Requisitos: experiência com atendimento e delivery, conhecimento do sistema Linx Menew, boa comunicação, organização e agilidade. Envie seu currículo para o e-mail andreiavcfernandes@gmail.com informando a vaga no assunto. Inscrições até 07/01/2027.",
+    applyUrl:
+      "mailto:andreiavcfernandes@gmail.com?subject=Operador(a)%20de%20Caixa%2FDelivery%20-%20Arb%C3%B3reo%20Restaurante",
+    applyLabel: "Enviar currículo por e-mail",
+    publishedAt: "2027-01-01",
+  },
+  {
     slug: "camareira-pousada-seducao",
     title: "Camareira",
     company: "Pousada Sedução",
