@@ -307,6 +307,81 @@ body{font-size:14px}
 h1,h2,h3,
 .job-item h3,.job-card h3,
 .home-cards h3,
-footer h3,
 .filters h2,
 .hub h2,.assistente h2,.insta h2,.curriculos h2{text-align:center!important}
+
+/* Modo escuro completo e legível (correção 01/01/2027) */
+html.dark{color-scheme:dark}
+html.dark body{background:#0f172a!important;color:#f1f5f9!important}
+html.dark main,html.dark main .container{background:#0f172a!important;color:#f1f5f9!important;box-shadow:none!important}
+html.dark h1,html.dark h2,html.dark h3,html.dark h4,
+html.dark main .container>h1,html.dark main h1,
+html.dark .home-section h2,html.dark .home-cards h3,
+html.dark .map-wrap h2,html.dark footer h3,
+html.dark .filters h2,html.dark .filter-grid label,
+html.dark .form-grid label,html.dark details.faq summary,
+html.dark .brand .site-name,html.dark .brand-left strong{color:#ffffff!important}
+html.dark p,html.dark li,html.dark span,html.dark label,html.dark summary,
+html.dark .home-section>p,html.dark .home-cards p,
+html.dark .job-item p,html.dark .job-card p,
+html.dark details.faq p,html.dark .text-page li{color:#e2e8f0!important}
+html.dark .muted,html.dark .job-meta,html.dark .map-legend,
+html.dark .stat span,html.dark .filters .steps,
+html.dark .brand .slogan,html.dark .brand-left small,
+html.dark .topbar .date-line,html.dark footer .copy,
+html.dark .empty,html.dark .ad-slot{color:#cbd5e1!important}
+html.dark a{color:#7dd3fc!important}
+html.dark .home-cards a,html.dark .job-links a,html.dark .job-links button,
+html.dark .job-card a,html.dark footer a{color:#7dd3fc!important}
+html.dark a.btn,html.dark .btn,html.dark button[type=submit]{color:#ffffff!important}
+html.dark .btn.white,html.dark .hero-search{color:#0b2a5b!important}
+html.dark .hero-login{color:#ffffff!important}
+html.dark .insta h2,html.dark .insta p,html.dark .insta small,
+html.dark .assistente h2,html.dark .assistente p,
+html.dark .curriculos h2,html.dark .curriculos p{color:#ffffff!important}
+/* Cards e superfícies: fundo escuro, nunca branco com texto claro */
+html.dark .stat,html.dark .home-cards article,
+html.dark .job-item,html.dark .job-card,html.dark article,
+html.dark .card,html.dark .checkout,html.dark .filters,html.dark .filter-box,
+html.dark .map-wrap,html.dark .hub,html.dark .plan,
+html.dark .search-box a,html.dark .modal-box,html.dark .cookie-banner,
+html.dark .ad-slot,html.dark details.faq{
+  background:#1e293b!important;color:#f1f5f9!important;
+  border-color:#334155!important;box-shadow:0 4px 16px rgba(0,0,0,.35)!important}
+html.dark .stat strong,html.dark .plan span{color:#ffffff!important}
+html.dark .plan.active{background:#1e3a5f!important;border-color:#38bdf8!important;box-shadow:0 0 0 2px #38bdf8 inset!important}
+html.dark .urgencia{background:#422006!important;border-color:#92400e!important;color:#fde68a!important}
+html.dark .upsell{background:#172554!important;border-color:#1d4ed8!important;color:#dbeafe!important}
+html.dark .desconto,html.dark .plan em{color:#4ade80!important}
+html.dark .error,html.dark .job-meta .deadline{color:#fca5a5!important}
+/* Formulários */
+html.dark input,html.dark select,html.dark textarea{
+  background:#0f172a!important;color:#f8fafc!important;border-color:#475569!important}
+html.dark input::placeholder,html.dark textarea::placeholder{color:#94a3b8!important}
+html.dark .chip{background:#1e293b!important;color:#e2e8f0!important;border-color:#475569!important}
+html.dark .chip.active{background:#0284c7!important;color:#ffffff!important;border-color:#0284c7!important}
+/* Tabelas */
+html.dark table.plans th{background:#1e3a5f!important;color:#ffffff!important}
+html.dark table.plans td{background:#1e293b!important;color:#f1f5f9!important;border-color:#334155!important}
+/* Topo, menu hambúrguer, rodapé e menu inferior */
+html.dark .topbar{background:linear-gradient(160deg,#0b1f3a,#123a5f)!important;color:#ffffff!important}
+html.dark .top-actions button{color:#ffffff!important;background:transparent!important}
+html.dark .main-nav{background:#0f172a!important;border-color:#334155!important}
+html.dark .main-nav a{color:#f1f5f9!important;border-color:#1e293b!important}
+html.dark .main-nav a:hover{background:#1e293b!important}
+html.dark footer{background:#0b1220!important;color:#e2e8f0!important;border-top:1px solid #334155!important}
+html.dark footer a:hover{color:#bae6fd!important}
+html.dark .bottom-nav{background:#0b1220!important;border-top:1px solid #334155!important}
+html.dark .bottom-nav a{color:#cbd5e1!important}
+html.dark .bottom-nav a.active{color:#38bdf8!important}
+html.dark .bottom-nav a.active svg{stroke:#38bdf8!important}
+html.dark .bottom-nav .ico svg{stroke:currentColor}
+html.dark .linkbtn{color:#cbd5e1!important}
+html.dark .skip-link{background:#0f172a!important;color:#ffffff!important}
+html.dark .bottom-nav span,html.dark .btn span,html.dark .hero-base44 span{color:inherit!important}
+
+/* Rodapé no formato padrão: títulos e links à esquerda (títulos das páginas seguem centralizados) */
+footer .cols,footer .cols>div{text-align:left!important}
+footer .cols h3,footer .cols h4{text-align:left!important}
+footer .cols ul,footer .cols li{text-align:left!important}
+footer .cols a{text-align:left!important}
