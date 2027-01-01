@@ -70,6 +70,19 @@ const JP = { city: "João Pessoa", state: "PB", lat: -7.1195, lng: -34.845 };
 const REMOTO = { city: "Remoto (Brasil)", state: "BR", lat: -14.235, lng: -51.9253 };
 
 export const JOBS: Job[] = [
+  {
+    slug: "assistente-departamento-pessoal-redepharma-campina-grande",
+    title: "Assistente de Departamento Pessoal",
+    company: "Redepharma",
+    city: "Campina Grande", state: "PB", lat: -7.2307, lng: -35.8817,
+    category: "nordeste",
+    role: "Departamento Pessoal",
+    contract: "Presencial — Campina Grande/PB",
+    description: "Vaga de Assistente de Departamento Pessoal na Redepharma, em Campina Grande/PB. Principais funções: controle do ponto eletrônico; gestão de faltas, atrasos e horas extras; acompanhamento de justificativas e ocorrências; gestão de afastamentos pelo INSS; emissão e acompanhamento de CAT; suporte às unidades e lideranças em demandas de Departamento Pessoal. Requisitos: superior completo ou cursando em Administração ou Ciências Contábeis; experiência em Departamento Pessoal e controle de ponto; conhecimento em INSS e emissão de CAT; domínio de Excel e sistemas de gestão; organização, responsabilidade e boa comunicação. Cadastre seu currículo no portal oficial Gestão e Gente da Redepharma e candidate-se à vaga de Assistente de Departamento Pessoal pelo link oficial abaixo. Inscrições abertas, sem prazo final informado na arte da vaga.",
+    applyUrl: "https://redepharma.cloud/gestao-e-gente/#vagas",
+    applyLabel: "Cadastrar currículo no portal Redepharma",
+    publishedAt: "2027-01-01",
+  },
   // ---------- Vagas enviadas por Alexandre em 01/01/2027 (só site) ----------
   {
     slug: "entregador-tecnico-geely-redencao-natal",
