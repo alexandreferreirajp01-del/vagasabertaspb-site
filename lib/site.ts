@@ -16,6 +16,17 @@ export const SITE = {
   city: "João Pessoa/PB",
 };
 
+export const WHATSAPP_GROUPS = [
+  { label: "Grupo 1 — Vagas no WhatsApp", url: "https://chat.whatsapp.com/IqaGqJ0iZ0YCw1kQ0McOrg?s=cl&p=a&iam=2" },
+  { label: "Grupo 2 — Vagas no WhatsApp", url: "https://chat.whatsapp.com/IoNEsLIic0ECcd6aiubMMP?s=cl&p=a&iam=2" },
+  { label: "Grupo 3 — Vagas no WhatsApp", url: "https://chat.whatsapp.com/DLoofcHc6Wh339ropCBWT1?s=cl&p=a&iam=2" },
+  { label: "Grupo 4 — Vagas no WhatsApp", url: "https://chat.whatsapp.com/BUR8B2wiCDw4nzysyyWAGU?s=cl&p=a&iam=2" },
+  { label: "Grupo 5 — Vagas no WhatsApp", url: "https://chat.whatsapp.com/CMOn1LzbjZpIDlAX1aNrxC?s=cl&p=a&iam=2" },
+  { label: "Grupo 6 — Vagas no WhatsApp", url: "https://chat.whatsapp.com/GYstXdJwMA9BHaNTq55wwu?s=cl&p=a&iam=2" },
+  { label: "Grupo 7 (novo) — Vagas no WhatsApp", url: "https://chat.whatsapp.com/EvHuh3craMAJIBvdagOBEI?s=cl&p=a&iam=2" },
+  { label: "Grupo aberto — Fórum", url: "https://chat.whatsapp.com/GOvdnaJYiB4DV0xoeFqiHQ?s=cl&p=a&iam=2" },
+];
+
 export const SOCIAL_LINKS = [
   { label: "Canal no WhatsApp", url: SITE.channelUrl },
   { label: "Grupo de vagas no WhatsApp", url: SITE.groupUrl },
