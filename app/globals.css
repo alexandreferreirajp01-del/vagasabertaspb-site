@@ -93,6 +93,7 @@ table.plans th { background: var(--navy); color: #fff; }
 .link-buttons a:first-child { background: var(--green); }
 .grupos-buttons a:first-child { background: var(--navy); }
 .grupos-buttons a.canal-button { background: var(--green); }
+.grupos-buttons a.telegram-button { background: #229ED9; }
 .profile-photo { display: block; width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin: 0 auto; border: 3px solid var(--navy); }
 form.contact { display: flex; flex-direction: column; gap: 12px; max-width: 560px; margin: 0 auto; }
 form.contact input, form.contact textarea { padding: 11px; border: 1px solid var(--border); border-radius: 8px; font-size: 15px; font-family: inherit; }

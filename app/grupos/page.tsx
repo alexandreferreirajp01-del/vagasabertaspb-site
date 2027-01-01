@@ -24,7 +24,7 @@ export default function GruposPage() {
         <a className="canal-button" href={SITE.channelUrl} target="_blank" rel="noreferrer">
           Canal VAGAS ABERTAS PB OFICIAL
         </a>
-        <a href="https://t.me/vagasabertaspb" target="_blank" rel="noreferrer">
+        <a className="telegram-button" href="https://t.me/vagasabertaspb" target="_blank" rel="noreferrer">
           Telegram — Vagas Abertas PB
         </a>
       </div>
