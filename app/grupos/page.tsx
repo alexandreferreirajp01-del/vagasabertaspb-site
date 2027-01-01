@@ -15,13 +15,13 @@ export default function GruposPage() {
         Escolha um grupo para entrar. Se um grupo estiver lotado, tente o próximo.
         As vagas são gratuitas: nunca pague taxa para se candidatar.
       </p>
-      <div className="link-buttons">
+      <div className="link-buttons grupos-buttons">
         {WHATSAPP_GROUPS.map((g) => (
           <a key={g.url} href={g.url} target="_blank" rel="noreferrer">
             {g.label}
           </a>
         ))}
-        <a href={SITE.channelUrl} target="_blank" rel="noreferrer">
+        <a className="canal-button" href={SITE.channelUrl} target="_blank" rel="noreferrer">
           Canal VAGAS ABERTAS PB OFICIAL
         </a>
       </div>
