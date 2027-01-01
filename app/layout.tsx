@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
+import Chatbot from "@/components/Chatbot";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -66,7 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container">{children}</div>
         </main>
         <Footer />
-        <CookieBanner />
+        <CookieBanner /><Chatbot />
       </body>
     </html>
   );

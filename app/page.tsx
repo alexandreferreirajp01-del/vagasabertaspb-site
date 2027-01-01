@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JOBS, isOpen } from "@/lib/jobs";
 import { SITE } from "@/lib/site";
-import MapJobs from "@/components/MapJobs";
 export const metadata: Metadata = { title: "Vagas de emprego em João Pessoa, Paraíba e home office", description: "Vagas Abertas PB: vagas em João Pessoa e na Paraíba, home office para todo o Brasil, concursos, cursos e dicas, com prazos conferidos na fonte oficial.", alternates: { canonical: "/" } };
 const FAQS: [string,string][] = [["Preciso pagar para me candidatar?","Não. A Vagas Abertas PB não cobra do candidato. Empresa séria também não cobra taxa, curso ou kit para contratar."],["Onde vejo as vagas abertas?","Na aba Vagas, com filtros por cidade, empresa, função, categoria, contrato e prazo."],["Como anuncio uma vaga da minha empresa?","Na página Parcerias você escolhe o pacote, paga online e envia a vaga para divulgação."]];
 export default function Home() {
@@ -24,7 +23,6 @@ export default function Home() {
       <article><h3>2. Confira</h3><p>Leia requisitos, local, contrato e prazo antes de enviar o currículo.</p><Link href="/noticias">Concursos e cursos</Link></article>
       <article><h3>3. Candidate-se</h3><p>Envie pelo canal oficial da empresa. Nunca pague taxa para participar.</p><Link href="/dicas">Dicas de carreira</Link></article>
     </div></section>
-    <section aria-labelledby="mapa-resumo"><h2 id="mapa-resumo">Onde estão as oportunidades</h2><MapJobs jobs={open} /></section>
     <section className="insta"><small>SIGA AGORA</small><h2>@vagasabertaspb</h2><p>63.138 seguidores acompanhando vagas novas todos os dias. Quem segue, se candidata primeiro!</p><a className="btn white big" href={SITE.instagramUrl} target="_blank" rel="noreferrer">Seguir no Instagram</a></section>
     <div className="ad-slot" aria-hidden="true">Espaço reservado para publicidade (Google AdSense)</div>
     <section className="home-section"><h2>Para empresas e parcerias</h2><p>Divulgue sua vaga para candidatos da Paraíba e de todo o Brasil no site, Instagram e demais redes. Escolha o pacote, pague online e envie os dados da vaga.</p><p className="center"><Link className="btn" href="/anuncie">Anunciar uma vaga</Link></p></section>
