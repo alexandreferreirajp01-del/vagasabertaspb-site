@@ -5,8 +5,7 @@ import { POSTS } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Dicas de carreira",
   description:
-    "Dicas práticas de currículo, entrevista, home office, concursos e primeiro emprego, escritas pela equipe da Vagas Abertas PB.",
-};
+    "Dicas práticas de currículo, entrevista, home office, concursos e primeiro emprego, escritas pela equipe da Vagas Abertas PB.", alternates:{canonical:"/dicas"} };
 
 export default function BlogPage() {
   return (
