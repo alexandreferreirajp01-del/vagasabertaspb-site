@@ -80,6 +80,27 @@ export const POSTS: Post[] = [
       "Respeite o horário comercial, não insista com mensagens repetidas no mesmo dia e responda rápido quando a empresa chamar. Se for chamado para entrevista, confirme presença e chegue no horário. No mercado de trabalho local, reputação se constrói nesses detalhes — e é ela que faz seu nome ser lembrado na próxima vaga.",
     ],
   },
+  {
+    slug: "profissoes-que-mais-contratam-brasil",
+    title: "As profissões que mais contratam no Brasil",
+    excerpt: "Carrossel publicado no Instagram @vagasabertaspb com as áreas que mais geram vagas formais, segundo dados do Novo Caged/MTE.",
+    date: "2026-12-30",
+    paragraphs: [
+      "O carrossel publicado no Instagram @vagasabertaspb em 30/12/2026 reuniu as profissões que mais contratam no Brasil com base nos dados oficiais do Novo Caged, do Ministério do Trabalho e Emprego. Áreas de serviços, comércio, alimentação, logística e atendimento seguem entre as que mais abrem vagas formais no país.",
+      "Para quem procura emprego em João Pessoa e na Paraíba, a dica é mirar nas funções com maior volume de contratação e manter o currículo atualizado para essas áreas. Acompanhe as vagas novas todos os dias aqui no site e no Instagram @vagasabertaspb.",
+    ],
+  },
+  {
+    slug: "vagas-home-office-fechando-janeiro-2027",
+    title: "5 vagas home office fechando em janeiro de 2027",
+    excerpt: "Lista publicada no Instagram @vagasabertaspb com links oficiais de candidatura: BIP Brasil, Hitss, Compass UOL, Eurofarma e Algar.",
+    date: "2026-12-30",
+    paragraphs: [
+      "O carrossel de vagas publicado no Instagram @vagasabertaspb em 30/12/2026 reuniu 5 vagas home office com inscrições fechando em janeiro de 2027, todas conferidas nas páginas oficiais das empresas na Gupy.",
+      "BIP Brasil — Desenvolvedora IA/RPA Pleno, inscrições até 04/01/2027: https://vemprabip.gupy.io/jobs/12844661. Hitss Brasil — Arquiteto de Soluções Multicloud PL, até 11/01/2027: https://globalhitss.gupy.io/jobs/12879266. Compass UOL — Desenvolvedor Salesforce Sênior, até 11/01/2027: https://compass.gupy.io/jobs/12842334. Eurofarma — Auxiliar de Escritório PcD, até 12/01/2027: https://comercialeurofarma.gupy.io/jobs/12996867. Algar — Analista de Exposição e Testes Pleno, até 15/01/2027: https://algar.gupy.io/jobs/13075748.",
+      "Candidate-se somente pelos links oficiais acima e confira o prazo na página de cada vaga antes de enviar o currículo.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {

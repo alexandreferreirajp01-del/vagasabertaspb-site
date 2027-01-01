@@ -1,6 +1,6 @@
 // Vagas publicadas no site. Para publicar uma vaga nova, adicione um item
 // nesta lista (copie um existente e troque os dados) e faça commit —
-// a Vercel publica automaticamente. Prazos conferidos em 29–30/12/2026.
+// a Vercel publica automaticamente. Prazos conferidos em 01/01/2027.
 import { SITE } from "./site";
 
 export type Category =
@@ -584,41 +584,54 @@ export const JOBS: Job[] = [
     publishedAt: "2026-12-30",
   },
   {
-    slug: "curso-excel-ifmg",
-    title: "Matemática Financeira e Administração Financeira no Excel",
-    company: "IFMG Campus Ribeirão das Neves",
-    ...REMOTO,
-    category: "cursos",
-    role: "Informática",
-    contract: "Gratuito, 30h EAD",
-    deadline: "2026-12-31",
-    remote: true,
-    description:
-      "Curso gratuito EAD de 30 horas com certificado do IFMG Campus Ribeirão das Neves: Matemática Financeira e Administração Financeira no Excel, aberto à comunidade externa a partir de 14 anos. Inscrições até 31/12/2026 pela página oficial do IFMG. Último dia.",
-    applyUrl:
-      "https://www.ifmg.edu.br/ribeiraodasneves/ifmg-campus-ribeirao-das-neves-abre-inscricoes-para-curso-gratuito-de-matematica-financeira-e-administracao-financeira-no-excel",
-    applyLabel: "Inscrição no curso",
-    publishedAt: "2026-12-30",
+    slug: "asg-ativa-joao-pessoa", title: "ASG", company: "Ativa", ...JP, category: "joao-pessoa", role: "Serviços Gerais", contract: "A combinar", deadline: "2027-01-06",
+    description: "Vaga de ASG na Ativa, em João Pessoa/PB. Requisitos: Ensino Fundamental Completo, experiência na função como diferencial, disponibilidade para trabalhar em equipe, educação, organização, postura, proatividade, comprometimento, responsabilidade e simpatia. Envie o currículo pelo WhatsApp informando que veio do Instagram @vagasabertaspb ou pelo e-mail selecao.rhativa@gmail.com. Inscrições até 06/01/2027.",
+    applyUrl: "https://wa.me/5583993376660?text=Ol%C3%A1!%20Vim%20do%20Instagram%20%40vagasabertaspb%20e%20quero%20enviar%20meu%20curr%C3%ADculo%20para%20a%20vaga%20de%20ASG", applyLabel: "Enviar currículo", publishedAt: "2026-12-31",
   },
   {
-    slug: "residencia-medica-pianco-pb-2027",
-    title: "Residência Médica em Piancó/PB — 15 vagas em 4 especialidades",
-    company: "Secretaria Municipal de Saúde de Piancó",
-    city: "Piancó",
-    state: "PB",
-    lat: -7.19,
-    lng: -37.93,
-    category: "concursos",
-    role: "Saúde",
-    contract: "Residência médica",
-    salary: "Bolsa de R$ 4.106,90",
-    deadline: "2027-01-08",
-    description:
-      "A Secretaria Municipal de Saúde de Piancó/PB abriu o Processo Seletivo da Residência Médica 2027 (Edital nº 02/2026), com 15 vagas de acesso direto: Psiquiatria (5 vagas, 3 anos), Medicina de Família e Comunidade (5 vagas, 2 anos), Radiologia e Diagnóstico por Imagem (3 vagas, 3 anos) e Ginecologia e Obstetrícia (2 vagas, 3 anos). Podem se inscrever médicos formados e acadêmicos do último semestre de Medicina com colação de grau até 28/02/2027. A bolsa mensal dos quatro programas é de R$ 4.106,90; em Medicina de Família e Comunidade, bolsa e complementação municipal (incluindo alimentação e moradia) totalizam até R$ 10.000,00 mensais, conforme regulamentação municipal e disponibilidade orçamentária. Inscrições até 08/01/2027, exclusivamente pelo formulário eletrônico oficial: http://form.repsys.com.br/inscricao/residencia-medica-edital-022026-pianco/ — taxa de R$ 400,00 para uma especialidade, com acréscimo de R$ 200,00 por especialidade adicional, paga por transferência ou PIX conforme o edital, com comprovante enviado pelo formulário até 08/01/2027. A prova objetiva (100 questões) será em 24/01/2027, das 8h às 12h, na Escola Municipal Luciano Freire de Farias, em Piancó/PB, seguida de análise curricular. Fonte oficial: Prefeitura de Piancó https://pianco.pb.gov.br/acesso-a-informacao/concurso_publico/p16_sectionid/418 e edital completo https://pianco.pb.gov.br/images/arquivos/documentos/1797947909.pdf — leia o edital inteiro antes de se inscrever e pague a taxa somente pelos dados oficiais que constam nele.",
-    applyUrl:
-      "http://form.repsys.com.br/inscricao/residencia-medica-edital-022026-pianco/",
-    applyLabel: "Inscrição do concurso",
-    publishedAt: "2027-01-01",
+    slug: "minerim-culinaria-mineira", title: "Garçom, Auxiliar de Cozinha, Supervisor de Loja e Cozinheiro Chefe", company: "Minerim Culinária Mineira", ...JP, category: "joao-pessoa", role: "Alimentação", contract: "A combinar",
+    description: "Vagas na Minerim Culinária Mineira, em João Pessoa/PB, para Garçom, Auxiliar de Cozinha, Supervisor de Loja e Cozinheiro Chefe, divulgadas no Instagram @vagasabertaspb. Envie seu currículo pelo WhatsApp da empresa.",
+    applyUrl: "https://wa.me/5583986580767", applyLabel: "Enviar currículo", publishedAt: "2026-12-30",
+  },
+  {
+    slug: "esquina-do-pao", title: "Atendente, Auxiliar de Produção e Operador(a) de Caixa", company: "Esquina do Pão", ...JP, category: "joao-pessoa", role: "Alimentação", contract: "A combinar", deadline: "2027-01-07",
+    description: "Vagas na Esquina do Pão, em João Pessoa/PB, para Atendente, Auxiliar de Produção e Operador(a) de Caixa, divulgadas no Instagram @vagasabertaspb até 07/01/2027. Confira os contatos na publicação oficial do perfil.",
+    applyUrl: "https://www.instagram.com/vagasabertaspb", applyLabel: "Ver no Instagram", publishedAt: "2026-12-30",
+  },
+  {
+    slug: "unisport-joao-pessoa", title: "Vagas Uni-sport", company: "Uni-sport", ...JP, category: "joao-pessoa", role: "Esporte", contract: "A combinar", deadline: "2027-01-08",
+    description: "Oportunidades divulgadas pela Uni-sport (@unisportbr) no Instagram @vagasabertaspb, em João Pessoa/PB, com divulgação até 08/01/2027. Confira a arte e o e-mail de candidatura na publicação oficial do perfil.",
+    applyUrl: "https://www.instagram.com/vagasabertaspb", applyLabel: "Ver no Instagram", publishedAt: "2026-12-30",
+  },
+  {
+    slug: "curriculos-profissionais", title: "Currículos Profissionais", company: "Vagas Abertas PB", ...JP, category: "joao-pessoa", role: "Serviços", contract: "Serviço R$ 9,90", deadline: "2027-01-11",
+    description: "Serviço de currículos profissionais do Vagas Abertas PB por R$ 9,90, com entrega em até 1 dia, divulgado no Instagram @vagasabertaspb até 11/01/2027. Entre em contato pelo WhatsApp oficial.",
+    applyUrl: "https://wa.me/5583998563368", applyLabel: "Entrar em contato", publishedAt: "2026-12-30",
+  },
+  {
+    slug: "selecao-prefeitura-gloria-do-goita-pe", title: "Prefeitura de Glória do Goitá/PE — 279 vagas", company: "Prefeitura de Glória do Goitá", city: "Glória do Goitá", state: "PE", lat: -8.002, lng: -35.294, category: "concursos", role: "Educação", contract: "Temporário", salary: "R$ 1.621,00 a R$ 2.800,00", deadline: "2027-01-08",
+    description: "Seleção Pública Simplificada da Prefeitura de Glória do Goitá/PE, Secretaria Municipal de Educação, com 279 vagas temporárias em 21 funções de níveis fundamental, médio e superior. Inscrição gratuita online ou presencial. Inscrições até 08/01/2027 pela página oficial da Prefeitura.",
+    applyUrl: "https://forms.gle/RPyxLXDgbj9cwsSm9", applyLabel: "Inscrição do concurso", publishedAt: "2026-12-28",
+  },
+  {
+    slug: "concurso-camara-morrinhos-ce", title: "Câmara Municipal de Morrinhos/CE — 16 vagas", company: "Câmara Municipal de Morrinhos", city: "Morrinhos", state: "CE", lat: -3.229, lng: -40.117, category: "concursos", role: "Administrativo", contract: "Efetivo", salary: "R$ 2.271,13 a R$ 3.900,00", deadline: "2027-01-26",
+    description: "Concurso da Câmara Municipal de Morrinhos/CE com 16 vagas efetivas em 12 cargos de nível fundamental e médio, prova objetiva em 14/02/2027. Inscrições até 26/01/2027 às 23h59 pela página oficial da SERCTAM.",
+    applyUrl: "https://serctam.viaparticipa.com.br/concursos/camara-morrinhos-2026", applyLabel: "Inscrição do concurso", publishedAt: "2026-12-28",
+  },
+  {
+    slug: "selecao-saude-bonito-pe", title: "Secretaria de Saúde de Bonito/PE — 198 vagas + CR", company: "Prefeitura de Bonito", city: "Bonito", state: "PE", lat: -8.472, lng: -35.728, category: "concursos", role: "Saúde", contract: "Temporário", salary: "R$ 1.621,00 + gratificações", deadline: "2027-01-14",
+    description: "Seleção Pública Simplificada da Secretaria Municipal de Saúde de Bonito/PE com 198 vagas e cadastro de reserva em 50 funções de níveis fundamental, médio, técnico e superior, sem prova objetiva. Inscrições até 14/01/2027 às 23h59 pelo Instituto IGEDUC.",
+    applyUrl: "https://igeduc.selecao.net.br/informacoes/197/", applyLabel: "Inscrição do concurso", publishedAt: "2026-12-28",
+  },
+  {
+    slug: "selecao-prefeitura-oroco-pe", title: "Prefeitura de Orocó/PE — 107 vagas + CR", company: "Prefeitura de Orocó", city: "Orocó", state: "PE", lat: -8.618, lng: -39.597, category: "concursos", role: "Educação", contract: "Temporário", salary: "R$ 1.621,00 a R$ 2.026,49", deadline: "2027-01-05",
+    description: "Seleção Pública Simplificada da Prefeitura de Orocó/PE, Secretaria Municipal de Educação, com 107 vagas temporárias e cadastro de reserva para auxiliar educacional e professores, sem prova. Inscrição gratuita online até 05/01/2027 às 23h59.",
+    applyUrl: "https://www.formcadastros.com.br", applyLabel: "Inscrição do concurso", publishedAt: "2026-12-28",
+  },
+  {
+    slug: "concurso-camara-pendencias-rn", title: "Câmara Municipal de Pendências/RN — 11 vagas + CR", company: "Câmara Municipal de Pendências", city: "Pendências", state: "RN", lat: -5.256, lng: -36.717, category: "concursos", role: "Administrativo", contract: "Efetivo", salary: "R$ 1.621,00 a R$ 3.500,00", deadline: "2027-02-07",
+    description: "Concurso da Câmara Municipal de Pendências/RN com 11 vagas imediatas e cadastro de reserva em 9 cargos efetivos de níveis fundamental, médio e superior. Edital republicado em 30/12/2026: inscrições de 07/01/2027 a 07/02/2027 e prova objetiva em 21/02/2027, pela página oficial da FUNVAPI.",
+    applyUrl: "https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/", applyLabel: "Inscrição do concurso", publishedAt: "2026-12-28",
   },
 ];
 
