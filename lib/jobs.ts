@@ -600,6 +600,26 @@ export const JOBS: Job[] = [
     applyLabel: "Inscrição no curso",
     publishedAt: "2026-12-30",
   },
+  {
+    slug: "residencia-medica-pianco-pb-2027",
+    title: "Residência Médica em Piancó/PB — 15 vagas em 4 especialidades",
+    company: "Secretaria Municipal de Saúde de Piancó",
+    city: "Piancó",
+    state: "PB",
+    lat: -7.19,
+    lng: -37.93,
+    category: "concursos",
+    role: "Saúde",
+    contract: "Residência médica",
+    salary: "Bolsa de R$ 4.106,90",
+    deadline: "2027-01-08",
+    description:
+      "A Secretaria Municipal de Saúde de Piancó/PB abriu o Processo Seletivo da Residência Médica 2027 (Edital nº 02/2026), com 15 vagas de acesso direto: Psiquiatria (5 vagas, 3 anos), Medicina de Família e Comunidade (5 vagas, 2 anos), Radiologia e Diagnóstico por Imagem (3 vagas, 3 anos) e Ginecologia e Obstetrícia (2 vagas, 3 anos). Podem se inscrever médicos formados e acadêmicos do último semestre de Medicina com colação de grau até 28/02/2027. A bolsa mensal dos quatro programas é de R$ 4.106,90; em Medicina de Família e Comunidade, bolsa e complementação municipal (incluindo alimentação e moradia) totalizam até R$ 10.000,00 mensais, conforme regulamentação municipal e disponibilidade orçamentária. Inscrições até 08/01/2027, exclusivamente pelo formulário eletrônico oficial: http://form.repsys.com.br/inscricao/residencia-medica-edital-022026-pianco/ — taxa de R$ 400,00 para uma especialidade, com acréscimo de R$ 200,00 por especialidade adicional, paga por transferência ou PIX conforme o edital, com comprovante enviado pelo formulário até 08/01/2027. A prova objetiva (100 questões) será em 24/01/2027, das 8h às 12h, na Escola Municipal Luciano Freire de Farias, em Piancó/PB, seguida de análise curricular. Fonte oficial: Prefeitura de Piancó https://pianco.pb.gov.br/acesso-a-informacao/concurso_publico/p16_sectionid/418 e edital completo https://pianco.pb.gov.br/images/arquivos/documentos/1797947909.pdf — leia o edital inteiro antes de se inscrever e pague a taxa somente pelos dados oficiais que constam nele.",
+    applyUrl:
+      "http://form.repsys.com.br/inscricao/residencia-medica-edital-022026-pianco/",
+    applyLabel: "Inscrição do concurso",
+    publishedAt: "2027-01-01",
+  },
 ];
 
 export function formatDeadline(iso?: string): string {
