@@ -633,6 +633,16 @@ export const JOBS: Job[] = [
     description: "Concurso da Câmara Municipal de Pendências/RN com 11 vagas imediatas e cadastro de reserva em 9 cargos efetivos de níveis fundamental, médio e superior. Edital republicado em 30/12/2026: inscrições de 07/01/2027 a 07/02/2027 e prova objetiva em 21/02/2027, pela página oficial da FUNVAPI.",
     applyUrl: "https://funvapi.com.br/index.php/2026/12/23/prefeitura-municipal-de-pendencias-rn/", applyLabel: "Inscrição do concurso", publishedAt: "2026-12-28",
   },
+  {
+    slug: "selecao-prefeitura-marcolandia-pi-84-vagas", title: "Prefeitura de Marcolândia/PI — 84 vagas + cadastro de reserva", company: "Prefeitura Municipal de Marcolândia", city: "Marcolândia", state: "PI", lat: -7.442, lng: -40.665, category: "concursos", role: "Educação, Saúde e Serviços Urbanos", contract: "Temporário", salary: "R$ 1.621,00 a R$ 4.750,00", deadline: "2027-01-05",
+    description: "Processo Seletivo Simplificado da Prefeitura de Marcolândia/PI (Edital nº 001/2026, banca AGA Serviços) com 84 vagas temporárias e cadastro de reserva em 16 funções de níveis fundamental incompleto, médio, técnico e superior: professor de educação infantil (12), professor dos anos iniciais (12), auxiliar de sala (25), professores de língua portuguesa, matemática, ciências, geografia, história e educação física, agente comunitário de saúde (5), agente de endemias (2), técnico de enfermagem (3), enfermeiro (1), dentista (1), auxiliar de saúde bucal (2) e gari (10). Remuneração de R$ 1.621,00 a R$ 4.750,00, jornada de 30h semanais para professores e 40h para as demais funções. Inscrições abertas de 22/12/2026 a 05/01/2027 às 23h59 (horário de Brasília), exclusivamente pelo site oficial da banca AGA Serviços, taxa de R$ 100,00 com pagamento por Pix ou boleto até o mesmo prazo. Prova objetiva e redação em 24/01/2027 em Marcolândia (gari faz apenas prova objetiva). Contratação temporária, validade de um ano da homologação. Leia o edital completo e inscreva-se somente pelo link oficial abaixo.",
+    applyUrl: "https://agaservicosbr.net/Publicacao.aspx?id=718968", applyLabel: "Inscrição do concurso", publishedAt: "2027-01-01",
+  },
+  {
+    slug: "residencia-medica-pianco-pb-2027", title: "Residência Médica em Piancó/PB — 15 vagas", company: "Secretaria Municipal de Saúde de Piancó", city: "Piancó", state: "PB", lat: -7.195, lng: -37.926, category: "concursos", role: "Saúde", contract: "Residência médica", salary: "Bolsa de R$ 4.106,90", deadline: "2027-01-08",
+    description: "Residência Médica da Secretaria Municipal de Saúde de Piancó/PB (Edital nº 02/2026) com 15 vagas de acesso direto: Psiquiatria (5), Medicina de Família e Comunidade (5), Radiologia e Diagnóstico por Imagem (3) e Ginecologia e Obstetrícia (2). Bolsa de R$ 4.106,90, com complementação municipal para Medicina de Família e Comunidade de até R$ 10.000,00. Inscrições abertas até 08/01/2027 pelo formulário oficial e prova em 24/01/2027. Leia o edital completo no site oficial da Prefeitura de Piancó e inscreva-se somente pelo link oficial abaixo.",
+    applyUrl: "http://form.repsys.com.br/inscricao/residencia-medica-edital-022026-pianco/", applyLabel: "Inscrição do concurso", publishedAt: "2027-01-01",
+  },
 ];
 
 export function formatDeadline(iso?: string): string {
