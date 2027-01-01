@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { JOBS } from "@/lib/jobs";
+import { JOBS, isOpen } from "@/lib/jobs";
 import JobExplorer from "@/components/JobExplorer";
+import MapJobs from "@/components/MapJobs";
 
 export const metadata: Metadata = {
   title: "Todas as vagas",
   description:
     "Busque vagas por cidade, empresa, função, categoria, contrato, salário e prazo. Vagas em João Pessoa/PB, home office, concursos e cursos gratuitos.",
-};
+ alternates:{canonical:"/vagas"}};
 
 export default async function VagasPage({
   searchParams,
@@ -22,7 +23,7 @@ export default async function VagasPage({
         traz empresa, cidade, prazo e o link oficial para enviar o currículo ou
         fazer a inscrição.
       </p>
-      <JobExplorer
+      <MapJobs jobs={JOBS.filter(j=>isOpen(j))} /><JobExplorer
         jobs={JOBS}
         initialCity={sp.cidade || ""}
         initialCategory={sp.categoria || ""}
