@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { SITE } from "@/lib/site";
 import { FOTO_ALEXANDRE } from "@/lib/foto";
 import { JOBS } from "@/lib/jobs";
-const NAV=[["Início","/"],["Vagas","/vagas"],["João Pessoa","/categorias/joao-pessoa"],["Home Office","/categorias/home-office"],["Concursos","/categorias/concursos"],["Cursos","/categorias/cursos"],["Dicas","/blog"],["Anuncie sua vaga","/anuncie"],["Links oficiais","/links"]];
+const NAV=[["Início","/"],["Vagas","/vagas"],["João Pessoa","/categorias/joao-pessoa"],["Home Office","/categorias/home-office"],["Concursos","/categorias/concursos"],["Cursos","/categorias/cursos"],["Notícias","/noticias"],["Dicas","/dicas"],["Anuncie sua vaga","/anuncie"],["Links oficiais","/links"]];
 export default function Header(){
  const [menu,setMenu]=useState(false); const [search,setSearch]=useState(false); const [q,setQ]=useState("");
  const results=useMemo(()=>{const t=q.trim().toLowerCase(); if(t.length<2)return[]; return JOBS.filter(j=>(j.title+" "+j.company+" "+j.city+" "+j.role).toLowerCase().includes(t)).slice(0,8)},[q]);
