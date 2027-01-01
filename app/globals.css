@@ -445,3 +445,13 @@ html.dark .brand-home img{filter:brightness(0) invert(1)}
 html.dark .top-actions button{color:#fff!important}
 html.dark .main-nav{background:#0f172a}
 html.dark .main-nav a{color:#f1f5f9}
+
+/* Barra superior fixa + logo/nome menores (Alexandre 01/01/2027) */
+.topbar{position:fixed!important;top:0;left:0;right:0;z-index:500}
+body{padding-top:48px}
+.top-row{min-height:48px;padding:4px 0}
+.brand-home{gap:6px}
+.brand-home img{width:28px;height:22px}
+.brand-home strong{font-size:14px}
+.top-actions button{width:36px;height:36px;font-size:20px}
+@media(min-width:900px){body{padding-top:92px}}

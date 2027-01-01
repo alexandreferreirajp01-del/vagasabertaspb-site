@@ -12,7 +12,7 @@ export default function Header(){
  return <header className="topbar">
   <div className="container">
    <div className="top-row">
-    <Link className="brand-home" href="/" aria-label="Vagas Abertas PB - Início"><img src="/logo-icone-transparente.svg" alt="" width="38" height="30"/><strong>Vagas Abertas PB</strong></Link>
+    <Link className="brand-home" href="/" aria-label="Vagas Abertas PB - Início"><img src="/logo-icone-transparente.svg" alt="" width="28" height="22"/><strong>Vagas Abertas PB</strong></Link>
     <div className="top-actions">
      <button aria-label="Modo escuro" onClick={()=>document.documentElement.classList.toggle("dark")}>☾</button>
      <button aria-label="Abrir menu" aria-expanded={menu} onClick={()=>{setMenu(!menu);setSearch(false)}}>☰</button>
