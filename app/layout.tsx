@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -26,7 +26,23 @@ export const metadata: Metadata = {
     type: "website", images: [{ url: "/og-image.svg", width: 1200, height: 630, alt: SITE.name }],
   },
   twitter: { card: "summary_large_image", title: SITE.name, description: SITE.slogan, images: ["/og-image.svg"] },
-  icons: { icon: "/favicon.svg" },
+  manifest: "/manifest.webmanifest",
+  applicationName: SITE.name,
+  appleWebApp: { capable: true, title: "Vagas PB", statusBarStyle: "default" },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0b2a5b",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -42,6 +58,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             strategy="afterInteractive"
           />
         )}
+        <Script id="pwa-sw" strategy="afterInteractive">
+          {`if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {})); }`}
+        </Script>
         <a className="skip-link" href="#conteudo">Pular para o conteúdo</a><Header />
         <main id="conteudo">
           <div className="container">{children}</div>
