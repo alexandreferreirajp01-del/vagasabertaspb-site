@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Vagas Abertas PB",
   domain: "vagasabertaspb.com.br",
-  url: "https://vagasabertaspb.com.br",
+  url: "https://www.vagasabertaspb.com.br",
   slogan: "Vagas de emprego na Paraíba e home office para todo o Brasil",
   author: "Alexandre Ferreira",
   business: "AF Serviços Digitais",

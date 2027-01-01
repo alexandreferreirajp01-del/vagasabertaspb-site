@@ -16,15 +16,16 @@ export const metadata: Metadata = {
   description:
     "Vagas de emprego em João Pessoa/PB e home office para todo o Brasil, concursos, cursos gratuitos e dicas de carreira. Inscrições conferidas na fonte oficial, com prazo visível.",
   keywords: ["vagas de emprego", "João Pessoa", "Paraíba", "home office", "concursos", "cursos gratuitos"],
-  authors: [{ name: SITE.author }],
+  authors: [{ name: SITE.author }], creator: SITE.author, publisher: SITE.name, alternates: { canonical: "/" }, robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   openGraph: {
     title: SITE.name,
     description: SITE.slogan,
     url: SITE.url,
     siteName: SITE.name,
     locale: "pt_BR",
-    type: "website",
+    type: "website", images: [{ url: "/og-image.svg", width: 1200, height: 630, alt: SITE.name }],
   },
+  twitter: { card: "summary_large_image", title: SITE.name, description: SITE.slogan, images: ["/og-image.svg"] },
   icons: { icon: "/favicon.svg" },
 };
 
@@ -41,8 +42,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             strategy="afterInteractive"
           />
         )}
-        <Header />
-        <main>
+        <a className="skip-link" href="#conteudo">Pular para o conteúdo</a><Header />
+        <main id="conteudo">
           <div className="container">{children}</div>
         </main>
         <Footer />
