@@ -68,7 +68,7 @@ export default function AdminPage() {
         <input placeholder="Link para enviar currículo / inscrição" value={form.applyUrl} onChange={(e) => set("applyUrl", e.target.value)} />
       </form>
       <h2>Bloco pronto para colar em lib/jobs.ts</h2>
-      <pre style={{ background: "#f4f7fb", border: "1px solid #dde3ec", borderRadius: 10, padding: 14, overflowX: "auto", fontSize: 13 }}>
+      <pre style={{ background: "#f4f7fb", border: "1px solid #dde3ec", borderRadius: 10, padding: 14, whiteSpace: "pre-wrap", overflowWrap: "anywhere", fontSize: 13 }}>
         {snippet}
       </pre>
       <div className="btn-row">
