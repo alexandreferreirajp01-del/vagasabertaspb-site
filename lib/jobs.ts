@@ -71,6 +71,20 @@ const REMOTO = { city: "Remoto (Brasil)", state: "BR", lat: -14.235, lng: -51.92
 
 export const JOBS: Job[] = [
   {
+    slug: "vagas-cozinha-de-jampa-joao-pessoa",
+    title: "Churrasqueiro, Jardineiro, Cozinheiro, Auxiliar de Cozinha, Atendente e Serviços Gerais",
+    company: "Cozinha de Jampa",
+    ...JP,
+    category: "joao-pessoa",
+    role: "Gastronomia / Restaurante",
+    contract: "Carteira assinada — segunda a sábado",
+    deadline: "2027-01-04",
+    description: "A Cozinha de Jampa (@cozinhadejampa), em João Pessoa/PB, está com vagas para Churrasqueiro, Jardineiro, Cozinheiro, Auxiliar de Cozinha, Atendente e Serviços Gerais. É necessário possuir experiência na função desejada. A empresa oferece refeição no local, carteira assinada, auxílio transporte e trabalho de segunda a sábado. Envie seu currículo para cozinhadejampacurriculo@gmail.com informando a função pretendida.",
+    applyUrl: "mailto:cozinhadejampacurriculo@gmail.com",
+    applyLabel: "Enviar currículo por e-mail",
+    publishedAt: "2027-01-02",
+  },
+  {
     slug: "vagas-farina-padaria-artesanal-joao-pessoa",
     title: "Atendimento, Estoque, Empacotamento e Produção",
     company: "Farina Padaria Artesanal",
