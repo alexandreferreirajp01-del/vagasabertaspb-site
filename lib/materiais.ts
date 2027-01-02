@@ -5,7 +5,8 @@ export type CategoriaMaterial =
   | "Videoaulas"
   | "Simulados"
   | "Cursos gratuitos PB e Nordeste"
-  | "Marketing digital";
+  | "Marketing digital"
+  | "Empregabilidade";
 
 export interface MaterialGratuito {
   id: string;
@@ -123,6 +124,66 @@ export const MATERIAIS: MaterialGratuito[] = [
     tipoAcesso: "Página do site",
   },
   {
+    id: "telegram-empregos-paraiba",
+    titulo: "Empregos Paraíba — canal no Telegram",
+    categoria: "Empregabilidade",
+    descricao: "Canal extraído do Telegram de Alexandre com vagas e oportunidades na Paraíba. Confira sempre a empresa, o prazo e o link oficial de candidatura antes de enviar o currículo; nunca pague taxa para participar de seleção.",
+    fonte: "Telegram — Empregos Paraíba",
+    url: "https://t.me/empregosparaiba",
+    regiao: "Paraíba",
+    tipoAcesso: "Link oficial",
+  },
+  {
+    id: "telegram-concursos-joao-pessoa",
+    titulo: "Concursos Prefeitura de João Pessoa — canal no Telegram",
+    categoria: "Editais de concursos",
+    descricao: "Canal extraído do Telegram de Alexandre para acompanhar concursos de João Pessoa/PB. Atenção: o histórico pode ter editais antigos vencidos; confirme o edital, as inscrições abertas e o prazo na fonte oficial antes de se inscrever.",
+    fonte: "Telegram — Concursos Prefeitura de João Pessoa",
+    url: "https://t.me/concursojp",
+    regiao: "João Pessoa/PB — Paraíba",
+    tipoAcesso: "Link oficial",
+  },
+  {
+    id: "telegram-vagas-ti",
+    titulo: "Vagas de TI para Todos — canal no Telegram",
+    categoria: "Empregabilidade",
+    descricao: "Canal extraído do Telegram de Alexandre com vagas de tecnologia, incluindo oportunidades remotas. Confira a empresa e candidate-se só pelo link oficial da vaga.",
+    fonte: "Telegram — Vagas de TI para Todos",
+    url: "https://t.me/vagastibr",
+    regiao: "Brasil e remoto",
+    tipoAcesso: "Link oficial",
+  },
+  {
+    id: "telegram-conectarh",
+    titulo: "Vagas de Emprego no Brasil | ConectaRH — canal no Telegram",
+    categoria: "Empregabilidade",
+    descricao: "Canal extraído do Telegram de Alexandre com vagas diárias no Brasil e candidatura gratuita segundo a descrição do canal. Nunca pague para enviar currículo ou participar de processo seletivo.",
+    fonte: "Telegram — ConectaRH",
+    url: "https://t.me/empregos",
+    regiao: "Brasil",
+    tipoAcesso: "Link oficial",
+  },
+  {
+    id: "telegram-python-brasil",
+    titulo: "Python Brasil — cursos, vagas e eventos de programação",
+    categoria: "Cursos gratuitos PB e Nordeste",
+    descricao: "Canal extraído do Telegram de Alexandre para compartilhamento de links, cursos, vagas e eventos sobre Python. Use para estudar programação e acompanhar a comunidade; confira cada curso na página de origem.",
+    fonte: "Telegram — Python Brasil",
+    url: "https://t.me/pythonbrasil",
+    regiao: "Online — todo o Brasil",
+    tipoAcesso: "Link oficial",
+  },
+  {
+    id: "mec-livros",
+    titulo: "MEC Livros — e-books gratuitos em domínio público e licenciados",
+    categoria: "E-books",
+    descricao: "Biblioteca digital pública do Ministério da Educação, gratuita com login gov.br. Reúne obras em domínio público e obras com autorização dos detentores dos direitos; leitura na plataforma oficial, sem baixar material pirata de canais do Telegram.",
+    fonte: "Ministério da Educação",
+    url: "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/mec-livros",
+    regiao: "Online — todo o Brasil",
+    tipoAcesso: "Link oficial",
+  },
+  {
     id: "evg-enap",
     titulo: "Escola Virtual de Governo (EV.G) — cursos gratuitos com certificado",
     categoria: "Cursos gratuitos PB e Nordeste",
@@ -172,4 +233,5 @@ export const CATEGORIAS_MATERIAIS: CategoriaMaterial[] = [
   "Simulados",
   "Cursos gratuitos PB e Nordeste",
   "Marketing digital",
+  "Empregabilidade",
 ];
