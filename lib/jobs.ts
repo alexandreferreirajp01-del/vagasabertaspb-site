@@ -71,6 +71,20 @@ const REMOTO = { city: "Remoto (Brasil)", state: "BR", lat: -14.235, lng: -51.92
 
 export const JOBS: Job[] = [
   {
+    slug: "vagas-farina-padaria-artesanal-joao-pessoa",
+    title: "Atendimento, Estoque, Empacotamento e Produção",
+    company: "Farina Padaria Artesanal",
+    ...JP,
+    category: "joao-pessoa",
+    role: "Padaria / Atendimento / Produção",
+    contract: "Presencial — João Pessoa/PB",
+    deadline: "2027-01-08",
+    description: "A Farina Padaria Artesanal está com vagas em João Pessoa/PB para Atendimento, Estoque, Empacotamento e Produção. Requisitos: ser comunicativo(a), proativo(a) e responsável, almejar crescimento profissional e gostar de pão. Envie seu currículo para farinaartesanal@gmail.com ou entre em contato pelo WhatsApp (83) 99660-1203. Informe no currículo a função pretendida.",
+    applyUrl: "https://wa.me/5583996601203?text=Ol%C3%A1!%20Vim%20do%20site%20Vagas%20Abertas%20PB%20e%20quero%20enviar%20meu%20curr%C3%ADculo%20para%20as%20vagas%20da%20Farina.",
+    applyLabel: "Enviar currículo pelo WhatsApp",
+    publishedAt: "2027-01-02",
+  },
+  {
     slug: "curso-gratuito-probabilidades-enem-ufac-200-vagas", title: "Curso gratuito online de Probabilidades para o Enem — 200 vagas (Ufac)", company: "Universidade Federal do Acre (Ufac)", ...REMOTO, category: "cursos", role: "Educação / Enem", contract: "Curso online gratuito (25h)", deadline: "2027-01-31", remote: true,
     description: "O Núcleo de Apoio ao Ensino e à Pesquisa em Estatística (Naepe), da Universidade Federal do Acre (Ufac), oferece 200 vagas no curso online gratuito Estudo das Probabilidades no Exame Nacional do Ensino Médio (Enem), com carga horária de 25 horas e conteúdo extensivo a outros vestibulares. O público-alvo prioritário são estudantes do ensino médio da rede pública, mas alunos de qualquer lugar do Brasil podem participar. As inscrições são gratuitas, por formulário online, até 31/01/2027, e as vagas serão preenchidas por ordem de inscrição. Ao se inscrever, o participante recebe por e-mail o passo a passo para entrar na sala de aula do curso na plataforma Moodle da Ufac e já pode começar, organizando seu tempo de estudo; as atividades devem ser concluídas até 15/02/2027. Quem atingir o aproveitamento mínimo exigido nas avaliações dentro do prazo receberá certificado, com emissão prevista para abril de 2027. O conteúdo é dividido em cinco módulos: espaços equiprováveis e conjuntos; probabilidade condicional, independência e regra do produto; Teorema de Bayes; problemas de probabilidade com análise combinatória; e urnas, probabilidade geométrica e problemas com circuitos, além de um simulado geral. Inscreva-se somente pelo formulário oficial da Ufac no link abaixo. Fonte oficial: https://www.ufac.br/site/noticias/2026/projeto-da-ufac-promove-curso-online-sobre-probabilidades-no-enem",
     applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeCVd_Aka1A6QZDyQUaKEkb0BBJZ8HWEXf1LrRNpkd9nt94yg/viewform", applyLabel: "Inscrição no curso", publishedAt: "2027-01-01",
