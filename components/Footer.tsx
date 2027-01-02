@@ -28,6 +28,7 @@ export default function Footer() { const path=usePathname(); const cls=(h:string
               <li><Link href="/categorias/cursos">Cursos gratuitos</Link></li>
               <li><Link href="/categorias/estagio">Estágio</Link></li>
               <li><Link className={cls("/blog")} href="/dicas">Dicas de carreira</Link></li>
+              <li><Link href="/materiais-gratuitos">Materiais gratuitos</Link></li>
             </ul>
           </div>
           <div>

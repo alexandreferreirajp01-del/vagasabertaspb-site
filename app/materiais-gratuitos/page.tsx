@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import MateriaisClient from "./MateriaisClient";
+import { SITE } from "@/lib/site";
+export const metadata: Metadata = { title:"Materiais gratuitos: editais, apostilas, e-books, simulados e cursos", description:"Editais de concursos, apostilas gratuitas, e-books, videoaulas, simulados e cursos gratuitos da Paraíba e do Nordeste, só de fontes oficiais ou autorizadas.", alternates:{canonical:"/materiais-gratuitos"} };
+export default function MateriaisGratuitosPage(){return(<div className="text-page"><h1>Materiais gratuitos</h1><p className="center muted">Editais de concursos, apostilas, e-books, videoaulas, simulados e cursos gratuitos da Paraíba e do Nordeste — publicados primeiro aqui no site/app e depois no Instagram, sempre com link para esta página.</p><p className="center muted">Só entra conteúdo gratuito de fonte oficial ou autorizado, com download ou acesso no link original. Nunca pague por material anunciado como gratuito aqui na {SITE.name}.</p><MateriaisClient/></div>);}
