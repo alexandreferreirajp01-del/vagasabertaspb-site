@@ -16,13 +16,73 @@ export interface MaterialGratuito {
   fonte: string;
   url: string;
   regiao: string;
-  tipoAcesso: "Link oficial" | "Download oficial" | "Página do site";
+  tipoAcesso: "Link oficial" | "Download oficial" | "Download gratuito" | "Página do site";
 }
 
 // Somente conteúdo gratuito de fonte oficial ou autorizado.
 // Nunca incluir material pago pirateado, apostila de cursinho sem autorização
 // ou arquivo do Telegram sem conferir origem e licença.
 export const MATERIAIS: MaterialGratuito[] = [
+  {
+    id: "original-apostila-portugues-concursos-pb",
+    titulo: "Apostila original de Português para Concursos — PB e Nordeste",
+    categoria: "Apostilas",
+    descricao: "Material próprio da Vagas Abertas PB: interpretação, concordância, regência, crase, pontuação, sintaxe e exercícios com gabarito.",
+    fonte: "Vagas Abertas PB — conteúdo original",
+    url: "https://drive.google.com/uc?id=16TSYA4rxsWfvWnKA5N3e29mWLojNaZXE&export=download",
+    regiao: "Paraíba e Nordeste",
+    tipoAcesso: "Download gratuito",
+  },
+  {
+    id: "original-simulado-matematica-raciocinio",
+    titulo: "Simulado original de Matemática e Raciocínio Lógico — 20 questões",
+    categoria: "Simulados",
+    descricao: "Simulado próprio com gabarito comentado: porcentagem, frações, regra de três, sequências, lógica, juros, geometria e probabilidade.",
+    fonte: "Vagas Abertas PB — conteúdo original",
+    url: "https://drive.google.com/uc?id=11xDT95lDViUUEOBFcf4QyQdNSHTwom5-&export=download",
+    regiao: "Paraíba e Nordeste",
+    tipoAcesso: "Download gratuito",
+  },
+  {
+    id: "original-ebook-curriculo-entrevista",
+    titulo: "E-book original: Currículo e Entrevista que Geram Chamadas",
+    categoria: "E-books",
+    descricao: "Guia prático para João Pessoa, Paraíba e Nordeste: currículo de uma página, WhatsApp profissional, entrevista e plano de sete dias.",
+    fonte: "Vagas Abertas PB — conteúdo original",
+    url: "https://drive.google.com/uc?id=1rTQ5BjM1BwV4AZCtDllKraxrTyvBtMEK&export=download",
+    regiao: "João Pessoa/PB e Nordeste",
+    tipoAcesso: "Download gratuito",
+  },
+  {
+    id: "original-guia-marketing-digital",
+    titulo: "Guia original de Marketing Digital para Pequenos Negócios",
+    categoria: "Marketing digital",
+    descricao: "Instagram, WhatsApp, Google local, conteúdo de 30 dias e anúncios locais com pouco dinheiro para negócios da PB e do Nordeste.",
+    fonte: "Vagas Abertas PB — conteúdo original",
+    url: "https://drive.google.com/uc?id=148GWBsXOBx90adRBhttFrQ5NXfg_FnMS&export=download",
+    regiao: "Paraíba e Nordeste",
+    tipoAcesso: "Download gratuito",
+  },
+  {
+    id: "original-apostila-informatica-basica",
+    titulo: "Apostila original de Informática Básica para Concursos",
+    categoria: "Apostilas",
+    descricao: "Windows, arquivos, internet, e-mail, editor de texto, planilhas, segurança digital e exercícios com gabarito.",
+    fonte: "Vagas Abertas PB — conteúdo original",
+    url: "https://drive.google.com/uc?id=1dBP5qxRQo0scce8f8npVpG9BhnaJVMPs&export=download",
+    regiao: "Paraíba e Nordeste",
+    tipoAcesso: "Download gratuito",
+  },
+  {
+    id: "original-guia-editais-plano-estudos",
+    titulo: "Guia original: Como Ler Editais e Montar Plano de Estudos",
+    categoria: "Editais de concursos",
+    descricao: "Passo a passo para analisar editais de prefeituras, câmaras, saúde, educação e segurança, montar ciclo de estudos e revisar sem desperdício.",
+    fonte: "Vagas Abertas PB — conteúdo original",
+    url: "https://drive.google.com/uc?id=1KGurkER2qiU1aQVBU3Qnnl6PA0iJjtvM&export=download",
+    regiao: "Paraíba e Nordeste",
+    tipoAcesso: "Download gratuito",
+  },
   {
     id: "concursos-site",
     titulo: "Editais e concursos anunciados na Paraíba e no Nordeste",
